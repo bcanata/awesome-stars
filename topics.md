@@ -1137,6 +1137,7 @@
 
 ## others 
 
+- [mvanhorn/panda-panda-panda](https://github.com/mvanhorn/panda-panda-panda) - Prompt-to-print multi-color Bambu Lab 3D printing toolkit, HueForge oil-painting relief pipeline, deterministic .3mf/CAD/slice gates, and AI agent skill.
 - [nullmoth/daisy](https://github.com/nullmoth/daisy) - Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.
 - [sozden/QMX-Dongle](https://github.com/sozden/QMX-Dongle) - Screenless WiFi interface for the QRP Labs QMX/QMX+ on an ESP32-S3: the browser is the radio (spectrum, SSB/CW/AM, FT8 TX/RX, CW skimmer & keyboard, SWR tools, logbook, PSKReporter)
 - [Sparks72/QMX-Radio-Room](https://github.com/Sparks72/QMX-Radio-Room) - QMX Interface now contained in Oblong container. New feature Auto Tune Spectrum Display.
