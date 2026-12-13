@@ -309,6 +309,7 @@
 
 ## Python 
 
+- [mvanhorn/panda-panda-panda](https://github.com/mvanhorn/panda-panda-panda) - Prompt-to-print multi-color Bambu Lab 3D printing toolkit, HueForge oil-painting relief pipeline, deterministic .3mf/CAD/slice gates, and AI agent skill.
 - [experientiallabs/experiential](https://github.com/experientiallabs/experiential) - Experiential is the open source, zero markup gateway for BYOK, self-hosted and 1000+ marketplace models. It learns from your traffic to cut costs, recommend better models, and train a specialized mode
 - [mfranzon/print3d](https://github.com/mfranzon/print3d) - The best skill for 3D printing
 - [Junkz3/wrench-board](https://github.com/Junkz3/wrench-board) - A senior microsoldering technician, available to every repair shop from the seasoned pro to the apprentice. Powered by Claude Opus 5
