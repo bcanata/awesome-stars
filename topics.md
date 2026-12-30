@@ -1153,6 +1153,7 @@
 
 ## others 
 
+- [1c3d1v3r/C-Portify](https://github.com/1c3d1v3r/C-Portify) - USB-B to USB-C conversion kit
 - [keremerkan/GIBKart](https://github.com/keremerkan/GIBKart) - GİB vergi ödeme sayfasında kayıtlı kartların otomatik doldurulmasını sağlayan Safari ve Chrome eklentisi (resmi değildir)
 - [mvanhorn/panda-panda-panda](https://github.com/mvanhorn/panda-panda-panda) - Prompt-to-print multi-color Bambu Lab 3D printing toolkit, HueForge oil-painting relief pipeline, deterministic .3mf/CAD/slice gates, and AI agent skill.
 - [nullmoth/daisy](https://github.com/nullmoth/daisy) - Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.
