@@ -230,6 +230,7 @@
 
 ## Others 
 
+- [1c3d1v3r/C-Portify](https://github.com/1c3d1v3r/C-Portify) - USB-B to USB-C conversion kit
 - [bushrabeg/turkce-humanizer](https://github.com/bushrabeg/turkce-humanizer) - Türkçe metinlerden yapay zekâ yazım imzalarını temizleyen Claude skill'i. YZ üretimi Türkçe'yi doğal, insan-sesli Türkçe'ye dönüştürür. | A Claude skill that removes AI writing signatures from Turkish
 - [TA-APRS/TA-APRS](https://github.com/TA-APRS/TA-APRS) - Windows APRS Digipeater & iGate Software
 - [bapttiste73/fableplan](https://github.com/bapttiste73/fableplan) - 
